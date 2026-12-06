@@ -1,0 +1,20 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "gStone Apps"
+            }
+        ],
+        "Category": "System Information",
+        "Description": "Shows this machine's Wi-Fi, LAN and Tailscale IPv4 addresses on the Plasma panel",
+        "EnabledByDefault": true,
+        "Icon": "network-wired",
+        "Id": "com.gstone.ipwidget",
+        "License": "GPL-3.0-or-later",
+        "Name": "gStone IP Widget",
+        "Version": "0.1",
+        "Website": "https://ko-fi.com/fletchgstoneapps"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

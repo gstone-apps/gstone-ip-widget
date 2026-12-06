@@ -1,0 +1,28 @@
+<!-- gStone IP Widget -->
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0
+      http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+    <kcfgfile name=""/>
+    <group name="General">
+        <entry name="compactMode" type="Bool">
+            <default>true</default>
+        </entry>
+        <entry name="useIcons" type="Bool">
+            <default>true</default>
+        </entry>
+        <entry name="textSize" type="Int">
+            <default>16</default>
+        </entry>
+        <entry name="loginNotice" type="Bool">
+            <default>true</default>
+        </entry>
+        <entry name="showPublicIp" type="Bool">
+            <default>false</default>
+        </entry>
+        <entry name="hiddenConnections" type="StringList"/>
+        <entry name="lastSnapshot" type="String">
+            <default></default>
+        </entry>
+    </group>
+</kcfg>

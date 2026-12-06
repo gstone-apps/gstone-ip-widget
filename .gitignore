@@ -1,0 +1,16 @@
+# gStone IP Widget
+.claude/
+.cursor/
+BOTS.md
+NOTES.md
+*.ods
+gstone-ip-widget-brief.md
+CODY-BRIEF*.md
+KDE-STORE-LISTING.md
+tests/
+*.plasmoid
+*.bak
+*~
+*.log
+build/
+dist/
