@@ -10,3 +10,5 @@
 - Settings are in the right-click menu. There is no separate Configure window.
 - Licence: GPL-3.0-or-later (see `COPYING`).
 - Support: ko-fi.com/fletchgstoneapps
+
+**How these apps are built:** I design and test every app myself, with Cursor and Grok Bot helping write and review the code. Every release is checked by two separate systems, tested on clean machines before it goes up, and the full source code is open on GitHub for anyone to inspect.

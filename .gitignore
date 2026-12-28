@@ -5,7 +5,8 @@ BOTS.md
 NOTES.md
 *.ods
 gstone-ip-widget-brief.md
-CODY-BRIEF*.md
+*-BRIEF*.md
+BRIEF-*.md
 KDE-STORE-LISTING.md
 tests/
 *.plasmoid
